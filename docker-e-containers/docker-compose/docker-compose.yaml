@@ -1,6 +1,9 @@
 services:
   nodeapp:
     build: ./node
+    depends_on:
+      mongo:
+        condition: service_healthy
 
   nginx:
     image: nginx:latest

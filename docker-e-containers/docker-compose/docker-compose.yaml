@@ -20,4 +20,7 @@ services:
       timeout: 5s
       retries: 5
     volumes:
-      - ./mongo-data:/data/db
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:
